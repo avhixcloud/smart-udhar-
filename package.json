@@ -1,0 +1,14 @@
+{
+  "name": "smart-udhar-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Smart Inventory & Udhar Management System",
+  "scripts": {
+    "dev": "node dev.js",
+    "build": "npm --prefix frontend run build",
+    "build:all": "npm --prefix backend install && npm --prefix frontend install --include=dev && npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev"
+  }
+}
