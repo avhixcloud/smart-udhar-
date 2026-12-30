@@ -104,3 +104,7 @@ frontend/
 3. **Suppliers** — purchase orders, restocking, cost tracking
 4. **WhatsApp/SMS reminders** — for customers with balances overdue by X days
 5. Deploy: frontend → Vercel/Netlify, backend → Render/Railway, database → MongoDB Atlas
+
+
+so here is the final live poject link - https://smart-udhar-q1t3.onrender.com/
+
